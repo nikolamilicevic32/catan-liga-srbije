@@ -1,0 +1,76 @@
+[
+  {
+    "broj": 1,
+    "ekstenzija": "Gradovi i vitezovi",
+    "sampion": "Krivi",
+    "partije": [
+      { "datum": "2025-09-04", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2025-09-12", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2025-11-27", "plasman": [["Cobe"], ["Ćomi", "Krivi"]] },
+      { "datum": "2026-01-22", "plasman": [["Cobe"], ["Krivi", "Ćomi"]] },
+      { "datum": "2026-01-28", "plasman": [["Ćomi"], ["Krivi"], ["Cobe"]] },
+      { "datum": "2026-01-28", "plasman": [["Krivi"], ["Cobe", "Ćomi"]] },
+      { "datum": "2026-03-26", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-04-23", "plasman": [["Krivi"], ["Cobe"], ["Ćomi"]] },
+      { "datum": "2026-05-28", "plasman": [["Krivi"], ["Ćomi"], ["Cobe"]] },
+      { "datum": "2026-05-28", "plasman": [["Krivi"], ["Cobe"], ["Ćomi"]] }
+    ],
+    "korekcija": {
+      "bodovi": {
+        "Krivi": 2,
+        "Cobe": 1
+      },
+      "napomena": "Konačni bodovi su iz zapisnika lige: Krivi ima 2, a Cobe 1 bod više nego što daju upisane partije."
+    }
+  },
+  {
+    "broj": 2,
+    "ekstenzija": "Gradovi i vitezovi",
+    "sampion": "Cobe",
+    "partije": [
+      { "datum": "2026-05-28", "plasman": [["Cobe"], ["Krivi", "Ćomi"]] },
+      { "datum": "2026-07-16", "plasman": [["Krivi"], ["Cobe"], ["Ćomi"]] },
+      { "datum": "2026-08-13", "plasman": [["Cobe"], ["Krivi"], ["Ćomi"]] },
+      { "datum": "2026-08-20", "plasman": [["Cobe"], ["Krivi"], ["Ćomi"]] },
+      { "datum": "2026-09-03", "plasman": [["Krivi"], ["Cobe"], ["Ćomi"]] },
+      { "datum": "2026-09-26", "plasman": [["Krivi"], ["Ćomi"], ["Cobe"]] },
+      { "datum": "2026-09-26", "plasman": [["Ćomi"], ["Krivi", "Cobe"]] }
+    ],
+    "korekcija": {
+      "bodovi": {
+        "Cobe": 3,
+        "Krivi": 2,
+        "Ćomi": 1
+      },
+      "napomena": "Konačni bodovi su iz zapisnika lige. Razlika od 3, 2 i 1 bod (Cobe, Krivi, Ćomi) odgovara jednoj partiji koja nije upisana."
+    }
+  },
+  {
+    "broj": 3,
+    "ekstenzija": "Gradovi i vitezovi",
+    "sampion": "Ćomi",
+    "partije": [
+      { "datum": "2026-10-19", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-10-31", "plasman": [["Cobe"], ["Krivi"], ["Ćomi"]] },
+      { "datum": "2026-10-31", "plasman": [["Ćomi"], ["Krivi"], ["Cobe"]] },
+      { "datum": "2026-11-03", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-11-03", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-11-19", "plasman": [["Ćomi"], ["Krivi"], ["Cobe"]] }
+    ]
+  },
+  {
+    "broj": 4,
+    "ekstenzija": "Gradovi i vitezovi",
+    "sampion": "Ćomi",
+    "partije": [
+      { "datum": "2026-11-26", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-12-01", "plasman": [["Cobe"], ["Ćomi"], ["Krivi"]] },
+      { "datum": "2026-12-06", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-12-06", "plasman": [["Krivi"], ["Cobe"], ["Ćomi"]] },
+      { "datum": "2026-12-14", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-12-24", "plasman": [["Cobe"], ["Ćomi"], ["Krivi"]] },
+      { "datum": "2026-12-27", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
+      { "datum": "2026-12-27", "plasman": [["Ćomi"], ["Krivi"], ["Cobe"]] }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="CLS">
+  <path fill="#f3e2b3" d="M50 0 93.3 25v50L50 100 6.7 75V25z"/>
+  <g stroke="#f3e2b3" stroke-width="2" stroke-linejoin="round">
+    <path fill="#e8b02e" d="M50 4 89.8 27 78.6 33.5 50 17z"/>
+    <path fill="#c4472b" d="M89.8 27v46l-11.2-6.5v-33z"/>
+    <path fill="#2f6e45" d="M89.8 73 50 96V83l28.6-16.5z"/>
+    <path fill="#93b844" d="M50 96 10.2 73l11.2-6.5L50 83z"/>
+    <path fill="#7f8d99" d="M10.2 73V27l11.2 6.5v33z"/>
+    <path fill="#e07b2a" d="M10.2 27 50 4v13L21.4 33.5z"/>
+  </g>
+  <path fill="#0a3542" d="M50 18.5 77.3 34.2v31.6L50 81.5 22.7 65.8V34.2z"/>
+  <g fill="none" stroke="#f3e2b3" stroke-width="4.6" stroke-linejoin="miter">
+    <path d="M42.500 40.500H34l-3.500 3.500v12l3.500 3.500h8.500"/>
+    <path d="M48 38.200v21.300h8.500"/>
+    <path d="M70.500 40.500H61v9.500h7.500v9.500H59"/>
+  </g>
+</svg>
