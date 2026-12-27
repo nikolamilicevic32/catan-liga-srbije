@@ -72,12 +72,5 @@
       { "datum": "2026-12-27", "plasman": [["Ćomi"], ["Cobe"], ["Krivi"]] },
       { "datum": "2026-12-27", "plasman": [["Ćomi"], ["Krivi"], ["Cobe"]] }
     ]
-  },
-  {
-    "broj": 5,
-    "ekstenzija": "Gradovi i vitezovi",
-    "partije": [
-      { "datum": "2026-12-27", "plasman": [["Cobe"], ["Krivi"], ["Ćomi"]] }
-    ]
   }
 ]
